@@ -9,8 +9,8 @@ Estudante de Desenvolvimento de Sistemas, interessado em programação e tecnolo
 ## 📚 Atualmente estudando
 
 - Programação e Algoritmos
-- Programação Web I
-- Banco de Dados I
+- Programação Web
+- Banco de Dados
 - Sistemas Embarcados
 
 ## 🛠️ Tecnologias e ferramentas
